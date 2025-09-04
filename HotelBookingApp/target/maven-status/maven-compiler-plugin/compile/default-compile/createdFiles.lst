@@ -1,0 +1,5 @@
+com\mycompany\hotelbookingapp\HotelBookingApp.class
+com\mycompany\hotelbookingapp\SingleRoom.class
+com\mycompany\hotelbookingapp\Room.class
+com\mycompany\hotelbookingapp\DoubleRoom.class
+com\mycompany\hotelbookingapp\Suite.class
